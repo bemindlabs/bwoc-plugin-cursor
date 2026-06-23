@@ -1,0 +1,28 @@
+---
+description: How to coordinate a BWOC agent fleet from Cursor via the bwoc CLI. Apply when the user wants to list/inspect agents, delegate or run a task on a fleet member, manage Saṅgha teams or their shared task list, or read workspace deep-memory.
+alwaysApply: false
+---
+
+# BWOC fleet
+
+This workspace may host a **BWOC** agent fleet. Coordinate it through the `bwoc` CLI —
+a thin shell-out, no server or daemon. Detect a fleet by the presence of
+`.bwoc/agents.toml` (or a set `BWOC_WORKSPACE`). Discover exact flags with
+`bwoc <verb> --help`, and always quote user-supplied values.
+
+## Command map
+
+- `bwoc list` / `bwoc status [agent|--all]` — who is in the fleet, and per-agent health. (read-only)
+- `bwoc send <agent> "<message>"` — append to an agent's inbox; fire-and-forget.
+- `bwoc run <agent> --task "<prompt>"` — run one task headless and capture the result (`--json`, `--timeout`).
+- `bwoc team list` / `bwoc task list <team>` — Saṅgha teams and their shared task lists. (read-only)
+- `bwoc memory list|show|search` — read workspace memory. (read-only)
+
+The matching `/bwoc-*` slash commands and the `bwoc-fleet` skill wrap these verbs.
+
+## Safety
+
+Prefer read-only verbs (`list`, `status`, `*-list`, `memory show/search`) when exploring.
+Treat `send`, `run`, `task`/`team` mutations, and `memory put/rm` as mutating — confirm
+intent before firing them against the live fleet. Pass `--workspace <path>` (or set
+`BWOC_WORKSPACE`) when the cwd is not inside the intended workspace.

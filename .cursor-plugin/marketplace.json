@@ -1,0 +1,20 @@
+{
+  "name": "bwoc",
+  "owner": {
+    "name": "BeMind Labs",
+    "email": "info@bemind.tech"
+  },
+  "metadata": {
+    "description": "BWOC fleet coordination for Cursor — drive an agent fleet, run headless tasks, and read shared memory via the bwoc CLI."
+  },
+  "plugins": [
+    {
+      "name": "bwoc",
+      "source": "./",
+      "description": "Coordinate a BWOC agent fleet from Cursor by wrapping the bwoc CLI.",
+      "keywords": ["bwoc", "agents", "fleet", "coordination", "memory"],
+      "category": "developer-tools",
+      "tags": ["agents", "automation", "orchestration"]
+    }
+  ]
+}

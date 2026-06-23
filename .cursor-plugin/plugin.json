@@ -1,0 +1,33 @@
+{
+  "name": "bwoc",
+  "displayName": "BWOC Fleet",
+  "version": "0.1.0",
+  "description": "Coordinate a BWOC agent fleet from Cursor — list/inspect agents, delegate or run headless tasks, manage Saṅgha teams and their shared task list, and read workspace deep-memory by wrapping the bwoc CLI.",
+  "author": {
+    "name": "BeMind Labs",
+    "email": "info@bemind.tech"
+  },
+  "homepage": "https://github.com/bemindlabs/bwoc-plugin-cursor",
+  "repository": "https://github.com/bemindlabs/bwoc-plugin-cursor",
+  "license": "MIT",
+  "keywords": [
+    "bwoc",
+    "agents",
+    "fleet",
+    "coordination",
+    "memory",
+    "sangha",
+    "multi-agent",
+    "cli"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "agents",
+    "automation",
+    "orchestration"
+  ],
+  "rules": "./rules/",
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "agents": "./agents/"
+}

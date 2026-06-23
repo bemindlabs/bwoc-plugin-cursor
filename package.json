@@ -1,0 +1,15 @@
+{
+  "name": "bwoc-plugin-cursor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BWOC fleet adapter for the Cursor editor — coordinate an agent fleet, run headless tasks, and read workspace memory via the bwoc CLI.",
+  "homepage": "https://github.com/bemindlabs/bwoc-plugin-cursor",
+  "repository": "https://github.com/bemindlabs/bwoc-plugin-cursor",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "gen-agents": "node scripts/gen-agents.mjs",
+    "test": "node scripts/validate.mjs"
+  }
+}
